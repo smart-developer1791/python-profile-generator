@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+jinja2
+faker
+python-multipart
+htmx
